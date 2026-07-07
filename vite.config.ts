@@ -3,6 +3,7 @@ import react from "@vitejs/plugin-react";
 import tailwindcss from "@tailwindcss/vite";
 import path from "node:path";
 
+// Trigger GitHub Actions deploy
 export default defineConfig({
   plugins: [react(), tailwindcss()],
   resolve: {
