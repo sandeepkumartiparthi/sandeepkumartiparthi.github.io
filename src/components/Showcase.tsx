@@ -90,7 +90,12 @@ const certificates = [
   {
     title: "Oracle — Agentic AI Certified Foundations Associate",
     tech: "Oracle University • Agentic AI Foundations",
-    thumbnail: "/assets/nptel_iot.png",
+    thumbnail: "/assets/oracle_agentic_ai.png",
+  },
+  {
+    title: "Cisco Networking Academy — Python Essentials 1",
+    tech: "Cisco Networking Academy • 01 Apr 2025",
+    thumbnail: "/assets/cisco_python_essentials.png",
   },
   {
     title: "Cisco Networking Academy — Cybersecurity Essentials",
@@ -106,11 +111,6 @@ const certificates = [
     title: "Industrial Training — Python Full Stack",
     tech: "Myaccess Pvt Ltd • Smt B. Seetha Polytechnic College",
     thumbnail: "/assets/python_fullstack.png",
-  },
-  {
-    title: "Cisco Networking Academy — Python Essentials",
-    tech: "Cisco Networking Academy",
-    thumbnail: "/assets/cisco_cybersecurity.png",
   },
   {
     title: "Cisco Networking Academy — Intro to Computer Skills",
@@ -190,29 +190,38 @@ function ProjectCard({ item }: { item: typeof projects[0] }) {
 }
 
 function CertCard({ item }: { item: typeof certificates[0] }) {
-
   return (
     <div
       className="group relative rounded-2xl border border-white/15 overflow-hidden bg-white/[0.06]
       hover:border-white/25 transition-all duration-500
-      hover:-translate-y-2 hover:shadow-2xl hover:shadow-white/10 backdrop-blur-md"
+      hover:-translate-y-2 hover:shadow-2xl hover:shadow-white/10 backdrop-blur-md flex flex-col"
       style={{ backdropFilter: "blur(20px)" }}
     >
-      <div className="relative h-48 overflow-hidden bg-white/5">
+      <div className="relative h-56 sm:h-60 overflow-hidden bg-zinc-950 flex items-center justify-center p-2.5">
         <img
           src={item.thumbnail}
           alt={item.title}
-          className="w-full h-full object-cover group-hover:scale-105 transition-transform duration-700"
+          className="w-full h-full object-contain group-hover:scale-105 transition-transform duration-700 rounded-lg"
         />
-        <div className="absolute inset-0 bg-gradient-to-t from-black/80 via-black/20 to-transparent" />
-        <div className="absolute bottom-4 left-4 right-4">
-          <p className="text-white font-semibold text-sm leading-snug line-clamp-2">{item.title}</p>
+        <div className="absolute inset-0 bg-gradient-to-t from-black/80 via-transparent to-transparent pointer-events-none" />
+        <div className="absolute bottom-3 left-4 right-4 pointer-events-none">
+          <p className="text-white font-semibold text-sm leading-snug line-clamp-2 drop-shadow-md">{item.title}</p>
         </div>
       </div>
-      <div className="px-5 py-4 flex items-center justify-start">
-        <span className="text-[10px] uppercase tracking-[0.25em] text-white/40 font-mono">
+      <div className="px-5 py-3 flex items-center justify-between mt-auto border-t border-white/5 bg-white/[0.02]">
+        <span className="text-[10px] uppercase tracking-[0.25em] text-white/50 font-mono">
           {item.tech}
         </span>
+        <a
+          href={item.thumbnail}
+          target="_blank"
+          rel="noopener noreferrer"
+          className="flex items-center gap-1 text-[11px] text-white/60 hover:text-white transition-colors"
+          title="View Full Certificate"
+        >
+          <span>View</span>
+          <span>↗</span>
+        </a>
       </div>
     </div>
   );

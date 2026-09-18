@@ -102,7 +102,7 @@ export default function App() {
                 className="w-8 h-8 rounded-full object-cover"
               />
 
-              <span className="text-[10px] md:text-xs tracking-[0.3em] text-white/70 uppercase font-medium">
+              <span className="text-xs md:text-sm tracking-[0.3em] text-white/90 uppercase font-semibold">
                 SANDEEP KUMAR
               </span>
             </div>
@@ -240,12 +240,12 @@ export default function App() {
                 className="cursor-pointer select-none flex flex-col"
               >
                 <h1
-                  className={`font-display uppercase leading-[0.85] tracking-[-0.03em] text-[15vw] md:text-[10.5vw] lg:text-[8.5rem] mb-3 md:mb-6 transition-all duration-300 ${colors[colorMode]}`}
+                  className={`font-display uppercase leading-[0.82] tracking-[-0.03em] text-[19vw] md:text-[13vw] lg:text-[11.5rem] mb-2 md:mb-5 transition-all duration-300 ${colors[colorMode]}`}
                 >
                   {displayedFirst || "\u00A0"}
                 </h1>
                 <h1
-                  className={`font-display uppercase leading-[0.85] tracking-[-0.03em] text-[15vw] md:text-[10.5vw] lg:text-[8.5rem] transition-all duration-300 ${colors[colorMode]}`}
+                  className={`font-display uppercase leading-[0.82] tracking-[-0.03em] text-[19vw] md:text-[13vw] lg:text-[11.5rem] transition-all duration-300 ${colors[colorMode]}`}
                 >
                   {displayedLast || "\u00A0"}
                 </h1>
