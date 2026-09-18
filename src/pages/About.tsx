@@ -459,14 +459,14 @@ export default function About() {
         <div class="resume-wrapper">
             <!-- Header -->
             <div class="header">
-                <img src="/assets/sandeep.png" alt="Sandeep Kumar" class="profile-photo">
+                <img src="/assets/sandeep.png" alt="Sandeep Kumar Tiparthi" class="profile-photo">
                 <div class="header-content">
-                    <h1>Sandeep Kumar</h1>
-                    <p class="title">Software Developer | Computer Science Engineer</p>
+                    <h1>SANDEEP KUMAR TIPARTHI</h1>
+                    <p class="title">Full-Stack Software Developer</p>
                     <div class="contact-info">
                         <div class="contact-item">
                             <span class="contact-icon">🏠︎</span>
-                            <span>Tadepalligudem, AP, India</span>
+                            <span>Tadepalligudem, Andhra Pradesh, India</span>
                         </div>
                         <div class="contact-item">
                             <span class="contact-icon">✉︎</span>
@@ -474,11 +474,15 @@ export default function About() {
                         </div>
                         <div class="contact-item">
                             <span class="contact-icon">🆆</span>
-                            <a href="https://sandeepkumartiparthi.github.io" target="_blank">sandeepkumartiparthi.github.io</a>
+                            <a href="https://sandeepkumartiparthi.github.io" target="_blank">Portfolio</a>
                         </div>
                         <div class="contact-item">
                             <span class="contact-icon">⛆</span>
-                            <a href="https://www.linkedin.com/in/sandeep-kumar-tiparthi-2452a5405?utm_source=share_via&utm_content=profile&utm_medium=member_android" target="_blank">sandeep-kumar-tiparthi</a>
+                            <a href="https://www.linkedin.com/in/sandeep-kumar-tiparthi-2452a5405?utm_source=share_via&utm_content=profile&utm_medium=member_android" target="_blank">LinkedIn</a>
+                        </div>
+                        <div class="contact-item">
+                            <span class="contact-icon">🐙</span>
+                            <a href="https://github.com/sandeepkumartiparthi" target="_blank">GitHub</a>
                         </div>
                     </div>
                 </div>
@@ -490,7 +494,7 @@ export default function About() {
                 <section class="section">
                     <h2 class="section-title">Professional Summary</h2>
                     <div class="summary-text">
-                        Aspiring Software Developer with strong foundations in software engineering, full-stack web development, data structures, algorithms, and database management systems. Proficient in Java, Python, C++, JavaScript, PHP, and Django, with experience developing scalable web applications and intelligent software solutions. Passionate about designing efficient, user-centric systems that solve real-world problems through innovative technology.
+                        Full-stack developer skilled across the MERN stack, Python, and Django, graduating April 2027. Built and deployed IRSA, a full-stack Agri-Tech platform integrating real-time weather telemetry, offline-first data synchronization, and a generative AI assistant, and engineered a quad-modal deepfake and misinformation forensics system achieving 98.6% classification accuracy. Strong fundamentals in data structures, algorithms, and DBMS — seeking a full-time Software Developer / SDE role.
                     </div>
                 </section>
 
@@ -499,11 +503,23 @@ export default function About() {
                     <h2 class="section-title">Technical Skills</h2>
                     <div class="skills-grid">
                         <div class="skill-category">
-                            <h3>Frontend & UI</h3>
+                            <h3>Languages</h3>
+                            <div class="skill-tags">
+                                <span class="skill-tag">Java</span>
+                                <span class="skill-tag">Python</span>
+                                <span class="skill-tag">C++</span>
+                                <span class="skill-tag">JavaScript</span>
+                                <span class="skill-tag">PHP</span>
+                            </div>
+                        </div>
+                        <div class="skill-category">
+                            <h3>Frontend</h3>
                             <div class="skill-tags">
                                 <span class="skill-tag">React</span>
                                 <span class="skill-tag">Next.js</span>
                                 <span class="skill-tag">TailwindCSS</span>
+                                <span class="skill-tag">HTML</span>
+                                <span class="skill-tag">CSS</span>
                             </div>
                         </div>
                         <div class="skill-category">
@@ -512,23 +528,22 @@ export default function About() {
                                 <span class="skill-tag">Node.js</span>
                                 <span class="skill-tag">Express</span>
                                 <span class="skill-tag">Django</span>
-                                <span class="skill-tag">Flask</span>
-                                <span class="skill-tag">FastAPI</span>
                             </div>
                         </div>
                         <div class="skill-category">
                             <h3>Databases</h3>
                             <div class="skill-tags">
                                 <span class="skill-tag">MySQL</span>
-                                <span class="skill-tag">SQLite</span>
                                 <span class="skill-tag">MongoDB</span>
+                                <span class="skill-tag">SQLite</span>
                                 <span class="skill-tag">Supabase</span>
                             </div>
                         </div>
                         <div class="skill-category">
                             <h3>AI / ML</h3>
                             <div class="skill-tags">
-                                <span class="skill-tag">OpenCV</span>
+                                <span class="skill-tag">PyTorch</span>
+                                <span class="skill-tag">Transformers</span>
                                 <span class="skill-tag">NumPy</span>
                                 <span class="skill-tag">Pandas</span>
                                 <span class="skill-tag">Scikit-Learn</span>
@@ -536,53 +551,62 @@ export default function About() {
                             </div>
                         </div>
                         <div class="skill-category">
-                            <h3>Dev Tools</h3>
+                            <h3>Tools & Deployment</h3>
                             <div class="skill-tags">
                                 <span class="skill-tag">Git</span>
                                 <span class="skill-tag">GitHub</span>
-                                <span class="skill-tag">Docker</span>
                                 <span class="skill-tag">GitHub Actions</span>
+                                <span class="skill-tag">Docker</span>
+                                <span class="skill-tag">Vercel</span>
+                                <span class="skill-tag">Render</span>
+                                <span class="skill-tag">Netlify</span>
                             </div>
                         </div>
                         <div class="skill-category">
-                            <h3>Deployment</h3>
+                            <h3>Core CS</h3>
                             <div class="skill-tags">
-                                <span class="skill-tag">Vercel</span>
-                                <span class="skill-tag">Railway</span>
-                                <span class="skill-tag">Render</span>
-                                <span class="skill-tag">Netlify</span>
+                                <span class="skill-tag">DSA</span>
+                                <span class="skill-tag">DBMS</span>
+                                <span class="skill-tag">Operating Systems</span>
+                                <span class="skill-tag">Networks</span>
+                                <span class="skill-tag">OOP</span>
                             </div>
                         </div>
                     </div>
                 </section>
 
-                <!-- Projects -->
+                <!-- Key Projects -->
                 <section class="section">
-                    <h2 class="section-title">Projects</h2>
+                    <h2 class="section-title">Key Projects</h2>
                     <div class="section-content">
                         <div class="project">
-                            <h3>AegisSwarm AI Defense Hub</h3>
-                            <p>• Developed an AI-powered multi-agent cybersecurity swarm pipeline for automated self-healing threat response, with a real-time status and logs dashboard built using React, Vite, and WebSockets.</p>
+                            <h3>IRSA — Intelligent Resource Ecosystem (Agri-Tech Platform) <span style="font-size: 13px; color: #888; font-weight: normal;">| MERN, OpenWeather API</span></h3>
+                            <p>• Built a full-stack MERN app with offline-first sync (IndexedDB/LocalStorage) and an Agro-Climate-Risk Matrix delivering real-time, traffic-light risk alerts from live weather telemetry.</p>
+                            <p>• Implemented blockchain-secured digital escrow with QR verification for trade handshakes, integrated Agmarknet market indices, and deployed on Render with a generative AI assistant agent.</p>
                         </div>
                         <div class="project">
-                            <h3>NeoQL Database Query Engine</h3>
-                            <p>• Developed a custom graph query interface and AST parser in TypeScript and Node.js combining SQL select structures with Neo4j-style node/relationship syntax.</p>
+                            <h3>Multimodal Deepfake & Misinformation Forensics <span style="font-size: 13px; color: #888; font-weight: normal;">| Python, PyTorch, C2PA, Hugging Face, SciPy</span></h3>
+                            <p>• Engineered a real-time quad-modal forensic system using 3D-DWT high-pass wavelet extraction, cross-attention feature fusion, and local FAISS vector caching to detect deepfakes, manipulated audio, and out-of-context news.</p>
+                            <p>• Deployed C2PA cryptographic fast-path validation and 4-bit AWQ inference on NVIDIA edge hardware, reaching 98.6% classification accuracy and 0.992 AUC-ROC over 98,000+ records at 108 ms latency within 1.8 GB VRAM.</p>
+                        </div>
+                    </div>
+                </section>
+
+                <!-- Other Projects -->
+                <section class="section">
+                    <h2 class="section-title">Other Projects</h2>
+                    <div class="section-content">
+                        <div class="project">
+                            <h3>Django College ERP System <span style="font-size: 13px; color: #888; font-weight: normal;">| Django, Python, SQLite</span></h3>
+                            <p>• Built a multi-role (Admin, HOD, Teacher, Student) ERP portal with attendance tracking and department-level analytics.</p>
                         </div>
                         <div class="project">
-                            <h3>Django College ERP System</h3>
-                            <p>• Engineered a multi-role (Admin, HOD, Teacher, Student) Enterprise Resource Planning portal using Django, Python, and SQLite, featuring course attendance trackers and department metrics.</p>
+                            <h3>Fake Profile Detection in Social Media Networks <span style="font-size: 13px; color: #888; font-weight: normal;">| Scikit-Learn, Pandas</span></h3>
+                            <p>• Built an ML pipeline to classify fraudulent social media profiles via feature engineering and classification models.</p>
                         </div>
                         <div class="project">
-                            <h3>Intelligent Agricultural Sales & Market Analytics Platform</h3>
-                            <p>• Developed a full-stack agricultural analytics platform for market intelligence and decision support using Node.js, React, Express, and MongoDB.</p>
-                        </div>
-                        <div class="project">
-                            <h3>Fake Profile Detection in Social Media Networks</h3>
-                            <p>• Developed a machine learning system using Scikit-Learn, NumPy, and Pandas to detect fraudulent profiles through feature analysis and classification models.</p>
-                        </div>
-                        <div class="project">
-                            <h3>Transfer Certificate (TC) Generator System</h3>
-                            <p>• Developed a secure web administration portal using PHP and MySQL to digitize and automate Transfer Certificate creation and student records retrieval.</p>
+                            <h3>Transfer Certificate (TC) Generator System <span style="font-size: 13px; color: #888; font-weight: normal;">| PHP, MySQL</span></h3>
+                            <p>• Built a secure web portal to digitize and automate Transfer Certificate generation and student record retrieval.</p>
                         </div>
                     </div>
                 </section>
@@ -591,11 +615,11 @@ export default function About() {
                 <section class="section">
                     <h2 class="section-title">Experience</h2>
                     <div class="education-item">
-                        <h3>Software Development Intern</h3>
-                        <p>NIT Andhra Pradesh (Remote) | May 2026 – July 2026</p>
-                        <p>• Assisted in project development, documentation, and technical research activities.</p>
-                        <p>• Collaborated with team members to collect, analyze, and organize project-related data.</p>
-                        <p>• Gained practical exposure to software development workflows and collaborative environments.</p>
+                        <h3>Software Development Intern — NIT Andhra Pradesh (Remote)</h3>
+                        <p style="color: #00d2ff; font-size: 13px; margin-bottom: 6px;">May 2026 – Jul 2026</p>
+                        <p>• Contributed to project development, technical documentation, and research activities within an agile team environment.</p>
+                        <p>• Collaborated with team members to collect, analyze, and organize project data to support development milestones.</p>
+                        <p>• Gained hands-on exposure to collaborative software development workflows and version-controlled codebases.</p>
                     </div>
                 </section>
 
@@ -604,12 +628,12 @@ export default function About() {
                     <h2 class="section-title">Education</h2>
                     <div class="education-item">
                         <h3>B.Tech in Computer Science & Engineering</h3>
-                        <p>Sasi Institute of Technology, Tadepalligudem | Expected Graduation: January 2027</p>
-                        <p>Current CGPA: 8.52 / 10</p>
+                        <p>Sasi Institute of Technology, Tadepalligudem | Expected Apr 2027</p>
+                        <p>CGPA: 8.52 / 10</p>
                     </div>
                     <div class="education-item">
                         <h3>Diploma in Computer Science Engineering</h3>
-                        <p>Smt. B. Seetha Polytechnic, Bhimavaram | January 2024</p>
+                        <p>Smt. B. Seetha Polytechnic, Bhimavaram | Jan 2024</p>
                         <p>Percentage: 90.22%</p>
                     </div>
                 </section>
@@ -618,13 +642,15 @@ export default function About() {
                 <section class="section">
                     <h2 class="section-title">Certifications</h2>
                     <div class="skills-grid">
-                        <div class="skill-category">
+                        <div class="skill-category" style="grid-column: span 2;">
                             <h3>Professional Credentials</h3>
                             <div class="skill-tags">
-                                <span class="skill-tag">Cisco Academy - Cybersecurity</span>
-                                <span class="skill-tag">Cisco Academy - Computer Skills</span>
-                                <span class="skill-tag">MyAccess - Python Programming</span>
-                                <span class="skill-tag">NPTEL - Internet of Things (IoT)</span>
+                                <span class="skill-tag">Oracle — Agentic AI Certified Foundations Associate</span>
+                                <span class="skill-tag">Cisco Networking Academy — Cybersecurity Essentials</span>
+                                <span class="skill-tag">NPTEL — Internet of Things (IoT)</span>
+                                <span class="skill-tag">Cisco Networking Academy — Python Essentials</span>
+                                <span class="skill-tag">Cisco Networking Academy — Intro to Computer Skills</span>
+                                <span class="skill-tag">MyAccess — Python Programming</span>
                             </div>
                         </div>
                     </div>
@@ -836,10 +862,10 @@ export default function About() {
               "
             >
               <p>
-                I am a passionate Software Developer and Computer Science Engineering
-                student graduating in January 2027. My journey in technology started
+                I am a passionate Full-Stack Software Developer and Computer Science Engineering
+                student graduating in April 2027. My journey in technology started
                 during school, which led me to pursue a Diploma in Computer Science
-                Engineering, graduating in 2024 with a 90.22% score.
+                Engineering at Smt. B. Seetha Polytechnic, graduating in 2024 with a 90.22% score.
               </p>
 
               <p>
@@ -848,23 +874,28 @@ export default function About() {
               </p>
 
               <p>
-                Over the years, I have developed a strong interest in full-stack
-                development, software engineering, databases, and ML/AI algorithms.
-                I genuinely enjoy designing clean, scalable, and user-centric systems
-                that solve real-world problems.
+                As a Software Development Intern at <strong>NIT Andhra Pradesh (Remote)</strong>,
+                I contributed to project development, technical documentation, and agile
+                workflows on version-controlled codebases.
               </p>
 
               <p>
-                I have built several complex projects, including the <strong>AegisSwarm AI Defense Hub</strong>, 
-                the <strong>NeoQL Database Query Engine</strong>, the <strong>Django College ERP System</strong>, 
-                an Intelligent Agricultural Sales platform, a Fake Profile Detection ML system, 
-                and a Transfer Certificate Generator.
+                Over the years, I have developed deep expertise across the MERN stack, Python, Django,
+                database management, and AI/ML architectures. I genuinely enjoy designing clean, scalable,
+                and user-centric systems that solve high-impact, real-world problems.
               </p>
 
               <p>
-                I continuously work to expand my expertise, holding certifications in
-                Cisco Cybersecurity, NPTEL IoT, and Python programming. I love the
-                process of collaborative engineering and building meaningful products.
+                My key projects include <strong>IRSA (Intelligent Resource Ecosystem)</strong>, 
+                a full-stack Agri-Tech platform deployed with an offline-first sync engine and 
+                generative AI assistant agent, and a real-time <strong>Multimodal Deepfake & Misinformation Forensics</strong> 
+                system achieving 98.6% classification accuracy. I have also built the <strong>Django College ERP System</strong>, 
+                a <strong>Fake Profile Detection ML Pipeline</strong>, and a <strong>Transfer Certificate Generator</strong>.
+              </p>
+
+              <p>
+                I continuously expand my technical domain, certified in Oracle Agentic AI,
+                Cisco Cybersecurity & Python Essentials, NPTEL IoT, and MyAccess Python Programming.
               </p>
             </div>
           </div>

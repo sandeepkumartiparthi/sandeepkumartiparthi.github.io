@@ -12,15 +12,17 @@ import { Routes, Route } from "react-router-dom";
 import About from "./pages/About";
 
 
-const logos = ["SANDEEP", "SOFTWARE", "DEVELOPER"];
+const logos = ["SANDEEP", "KUMAR", "SOFTWARE", "DEVELOPER"];
 
 export default function App() {
   const [showWelcome, setShowWelcome] = useState(true);
   const [time, setTime] = useState("");
   const [mobileMenu, setMobileMenu] = useState(false);
 
-  const text = "SANDEEP";
-  const [displayed, setDisplayed] = useState("");
+  const textFirst = "SANDEEP";
+  const textLast = "KUMAR";
+  const [displayedFirst, setDisplayedFirst] = useState("");
+  const [displayedLast, setDisplayedLast] = useState("");
   const [colorMode, setColorMode] = useState(0);
 
   const colors = [
@@ -63,14 +65,27 @@ export default function App() {
   }, []);
 
   useEffect(() => {
-    setDisplayed("");
+    setDisplayedFirst("");
+    setDisplayedLast("");
     let i = 0;
-    function type() {
-      setDisplayed(text.slice(0, i + 1));
+    function typeFirst() {
+      setDisplayedFirst(textFirst.slice(0, i + 1));
       i++;
-      if (i < text.length) setTimeout(type, 200);
+      if (i < textFirst.length) {
+        setTimeout(typeFirst, 140);
+      } else {
+        let j = 0;
+        function typeLast() {
+          setDisplayedLast(textLast.slice(0, j + 1));
+          j++;
+          if (j < textLast.length) {
+            setTimeout(typeLast, 140);
+          }
+        }
+        setTimeout(typeLast, 120);
+      }
     }
-    type();
+    typeFirst();
   }, []);
 
   return (
@@ -88,7 +103,7 @@ export default function App() {
               />
 
               <span className="text-[10px] md:text-xs tracking-[0.3em] text-white/70 uppercase font-medium">
-                SANDEEP
+                SANDEEP KUMAR
               </span>
             </div>
             <ul className="hidden md:flex items-center gap-10 text-xs tracking-widest text-white/70 uppercase">
@@ -220,12 +235,21 @@ export default function App() {
             {/* Background left empty */}
 
             <div className="relative z-10 w-full h-full flex flex-col justify-between px-6 md:px-12 pt-24 pb-10">
-              <h1
+              <div
                 onClick={() => setColorMode((prev) => (prev + 1) % colors.length)}
-                className={`font-display uppercase leading-[0.85] tracking-[-0.03em] text-[22vw] md:text-[14vw] lg:text-[13rem] cursor-pointer transition-all duration-300 ${colors[colorMode]}`}
+                className="cursor-pointer select-none flex flex-col"
               >
-                {displayed || "\u00A0"}
-              </h1>
+                <h1
+                  className={`font-display uppercase leading-[0.85] tracking-[-0.03em] text-[15vw] md:text-[10.5vw] lg:text-[8.5rem] mb-3 md:mb-6 transition-all duration-300 ${colors[colorMode]}`}
+                >
+                  {displayedFirst || "\u00A0"}
+                </h1>
+                <h1
+                  className={`font-display uppercase leading-[0.85] tracking-[-0.03em] text-[15vw] md:text-[10.5vw] lg:text-[8.5rem] transition-all duration-300 ${colors[colorMode]}`}
+                >
+                  {displayedLast || "\u00A0"}
+                </h1>
+              </div>
 
               <p className="md:absolute md:top-28 md:right-12
 mt-4 md:mt-0

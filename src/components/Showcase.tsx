@@ -1,6 +1,13 @@
 import { useState, useRef, useCallback, useEffect } from "react";
 
 const techStack = [
+  // Languages
+  { name: "Python", icon: "https://cdn.simpleicons.org/python/3776AB", color: "#3776AB" },
+  { name: "Java", icon: "https://cdn.simpleicons.org/openjdk/FFFFFF", color: "#FFFFFF" },
+  { name: "C++", icon: "https://cdn.simpleicons.org/cplusplus/00599C", color: "#00599C" },
+  { name: "JavaScript", icon: "https://cdn.simpleicons.org/javascript/F7DF1E", color: "#F7DF1E" },
+  { name: "PHP", icon: "https://cdn.simpleicons.org/php/777BB4", color: "#777BB4" },
+
   // Frontend
   { name: "React", icon: "https://cdn.simpleicons.org/react/61DAFB", color: "#61DAFB" },
   { name: "Next.js", icon: "https://cdn.simpleicons.org/nextdotjs/FFFFFF", color: "#FFFFFF" },
@@ -10,95 +17,105 @@ const techStack = [
   { name: "Node.js", icon: "https://cdn.simpleicons.org/nodedotjs/339933", color: "#339933" },
   { name: "Express", icon: "https://cdn.simpleicons.org/express/FFFFFF", color: "#FFFFFF" },
   { name: "Django", icon: "https://cdn.simpleicons.org/django/092E20", color: "#092E20" },
-  { name: "Flask", icon: "https://cdn.simpleicons.org/flask/FFFFFF", color: "#FFFFFF" },
-  { name: "FastAPI", icon: "https://cdn.simpleicons.org/fastapi/009688", color: "#009688" },
   
   // Database
   { name: "MySQL", icon: "https://cdn.simpleicons.org/mysql/4479A1", color: "#4479A1" },
-  { name: "SQLite", icon: "https://cdn.simpleicons.org/sqlite/003B57", color: "#003B57" },
   { name: "MongoDB", icon: "https://cdn.simpleicons.org/mongodb/47A248", color: "#47A248" },
+  { name: "SQLite", icon: "https://cdn.simpleicons.org/sqlite/003B57", color: "#003B57" },
   { name: "Supabase", icon: "https://cdn.simpleicons.org/supabase/3ECF8E", color: "#3ECF8E" },
   
   // AI / ML
-  { name: "OpenCV", icon: "https://cdn.simpleicons.org/opencv/5C3EE8", color: "#5C3EE8" },
+  { name: "PyTorch", icon: "https://cdn.simpleicons.org/pytorch/EE4C2C", color: "#EE4C2C" },
+  { name: "Hugging Face", icon: "https://cdn.simpleicons.org/huggingface/FFD21E", color: "#FFD21E" },
   { name: "NumPy", icon: "https://cdn.simpleicons.org/numpy/013243", color: "#013243" },
   { name: "Pandas", icon: "https://cdn.simpleicons.org/pandas/150458", color: "#150458" },
   { name: "Scikit-Learn", icon: "https://cdn.simpleicons.org/scikitlearn/F7931E", color: "#F7931E" },
   { name: "Matplotlib", icon: "https://cdn.simpleicons.org/matplotlib/FFFFFF", color: "#FFFFFF" },
   
-  // Dev Tools
+  // Dev Tools & Deployment
   { name: "Git", icon: "https://cdn.simpleicons.org/git/F05032", color: "#F05032" },
-  { name: "GitHub", icon: "https://cdn.simpleicons.org/github/FFFFFF", color: "#FFFFFF" },
-  { name: "Docker", icon: "https://cdn.simpleicons.org/docker/2496ED", color: "#2496ED" },
   { name: "GitHub Actions", icon: "https://cdn.simpleicons.org/githubactions/2088FF", color: "#2088FF" },
-  
-  // Deployment
-  { name: "Vercel", icon: "https://cdn.simpleicons.org/vercel/FFFFFF", color: "#FFFFFF" },
-  { name: "Railway", icon: "https://cdn.simpleicons.org/railway/FFFFFF", color: "#FFFFFF" },
+  { name: "Docker", icon: "https://cdn.simpleicons.org/docker/2496ED", color: "#2496ED" },
   { name: "Render", icon: "https://cdn.simpleicons.org/render/46E3B7", color: "#46E3B7" },
+  { name: "Vercel", icon: "https://cdn.simpleicons.org/vercel/FFFFFF", color: "#FFFFFF" },
   { name: "Netlify", icon: "https://cdn.simpleicons.org/netlify/00C7B7", color: "#00C7B7" },
 ];
 
 const projects = [
   {
-    title: "Agricultural Sales Analytics",
-    description: "A full-stack agricultural analytics platform for market intelligence, forecasting, and responsive stakeholder dashboards.",
-    tech: "Node.js + React + Express + MongoDB",
+    title: "IRSA — Intelligent Resource Ecosystem",
+    description: "Full-stack Agri-Tech platform featuring real-time weather telemetry, offline-first sync (IndexedDB), blockchain digital escrow, and generative AI assistant.",
+    tech: "MERN + OpenWeather API + IndexedDB + Render",
     thumbnail: "/assets/agri_analytics.png",
     github: "https://agri-intelligent-sales.onrender.com",
   },
   {
-    title: "AegisSwarm AI Defense Hub",
-    description: "An AI-powered multi-agent cybersecurity swarm dashboard for real-time monitoring and threat self-healing workflows.",
-    tech: "React + Vite + WebSockets + Tailwind",
+    title: "Multimodal Deepfake & Misinformation Forensics",
+    description: "Real-time quad-modal forensics system with 3D-DWT high-pass wavelet extraction, cross-attention fusion, and 4-bit AWQ edge inference achieving 98.6% accuracy.",
+    tech: "Python + PyTorch + C2PA + Hugging Face + SciPy",
     thumbnail: "/assets/aegis_swarm.png",
     github: "https://github.com/sandeepkumartiparthi",
   },
   {
-    title: "NeoQL Database Query Engine",
-    description: "A custom graph query interface combining SQL-like select statements with Neo4j-style node and relationship patterns.",
-    tech: "TypeScript + Node.js + AST Parser + GraphDB",
-    thumbnail: "/assets/neoql.png",
-    github: "https://github.com/sandeepkumartiparthi",
-  },
-  {
     title: "Django College ERP System",
-    description: "An Enterprise Resource Planning platform for student, HOD, and teacher profiles with session-based attendance management.",
+    description: "Enterprise Resource Planning platform for student, teacher, and HOD profiles with session-based attendance management and department analytics.",
     tech: "Django + Python + SQLite + Tailwind",
     thumbnail: "/assets/college_erp.png",
     github: "https://github.com/sandeepkumartiparthi",
   },
   {
-    title: "Fake Profile Detection",
-    description: "A machine learning system employing classification models to analyze social network datasets and flag suspicious accounts.",
-    tech: "Python + ML + Numpy + Pandas + Scikit-Learn",
+    title: "Fake Profile Detection in Social Networks",
+    description: "Machine learning classification pipeline analyzing social network behavior patterns and profile metadata to identify fraudulent accounts.",
+    tech: "Python + Scikit-Learn + Pandas + NumPy",
     thumbnail: "/assets/social_fraud.png",
     github: "https://github.com/sandeepkumartiparthi",
   },
   {
-    title: "Transfer Certificate Generator",
-    description: "A digital student record management system automating school Transfer Certificate generation and retrieval.",
+    title: "Transfer Certificate (TC) Generator System",
+    description: "Secure web administration portal digitizing and automating school Transfer Certificate generation, validation, and student record retrieval.",
     tech: "PHP + MySQL + HTML + CSS + JS",
     thumbnail: "/assets/tc_generator.png",
+    github: "https://github.com/sandeepkumartiparthi",
+  },
+  {
+    title: "NeoQL Database Query Engine",
+    description: "Custom graph query interface and AST parser in TypeScript and Node.js combining SQL select structures with Neo4j-style node/relationship patterns.",
+    tech: "TypeScript + Node.js + AST Parser + GraphDB",
+    thumbnail: "/assets/neoql.png",
     github: "https://github.com/sandeepkumartiparthi",
   },
 ];
 
 const certificates = [
   {
-    title: "NPTEL Online Certification - Introduction to IoT",
+    title: "Oracle — Agentic AI Certified Foundations Associate",
+    tech: "Oracle University • Agentic AI Foundations",
+    thumbnail: "/assets/nptel_iot.png",
+  },
+  {
+    title: "Cisco Networking Academy — Cybersecurity Essentials",
+    tech: "Cisco Networking Academy • EdCreate Foundation",
+    thumbnail: "/assets/cisco_cybersecurity.png",
+  },
+  {
+    title: "NPTEL Online Certification — Internet of Things (IoT)",
     tech: "IIT Kharagpur • 77% Score",
     thumbnail: "/assets/nptel_iot.png",
   },
   {
-    title: "Cisco Networking Academy - Introduction to Cybersecurity",
-    tech: "EdCreate Foundation",
+    title: "Industrial Training — Python Full Stack",
+    tech: "Myaccess Pvt Ltd • Smt B. Seetha Polytechnic College",
+    thumbnail: "/assets/python_fullstack.png",
+  },
+  {
+    title: "Cisco Networking Academy — Python Essentials",
+    tech: "Cisco Networking Academy",
     thumbnail: "/assets/cisco_cybersecurity.png",
   },
   {
-    title: "Industrial Training Certificate - Python Full Stack",
-    tech: "Myaccess Pvt Ltd • Smt B. Seetha Polytechnic College",
-    thumbnail: "/assets/python_fullstack.png",
+    title: "Cisco Networking Academy — Intro to Computer Skills",
+    tech: "Cisco Networking Academy",
+    thumbnail: "/assets/cisco_cybersecurity.png",
   },
 ];
 
