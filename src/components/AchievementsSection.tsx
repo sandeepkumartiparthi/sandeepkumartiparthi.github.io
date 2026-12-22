@@ -1,30 +1,17 @@
-const achievements = [
+const experiences = [
   {
-    type: "Experience • Internship",
-    title: "Summer Internship — Web Application Development",
+    role: "Summer Intern — Web Application Development",
     organization: "National Institute of Technology, Andhra Pradesh",
     period: "21 May 2026 – 3 Jul 2026 • Offline Mode",
     description:
       "Completed Summer Internship in Web Application Development at the Dept. of Computer Science and Engineering, NIT Andhra Pradesh.",
-    thumbnail: "/assets/nit_ap_internship.png",
   },
   {
-    type: "Experience • Gen AI Internship",
-    title: "Campus Internship — Gen AI",
+    role: "Campus Intern — Gen AI",
     organization: "Huebits Tech Pvt. Ltd.",
-    period: "08 Jun 2026 – 11 Jul 2026 • ID: HUEBITS/AI/2026/589",
+    period: "08 Jun 2026 – 11 Jul 2026",
     description:
       'Worked on the project titled "AI driven bank assistant for transaction analysis and customer support."',
-    thumbnail: "/assets/huebits_genai_internship.png",
-  },
-  {
-    type: "Achievement • Certification",
-    title: "Digital Skills Readiness Program — DotNet Full Stack",
-    organization: "Wipro TalentNext",
-    period: "Jul 2026 – Oct 2026 • ID: TNext-SE-2026-N_262250033",
-    description:
-      "Successfully completed the Wipro TalentNext Tech Skill course in DotNet Full Stack.",
-    thumbnail: "/assets/wipro_dotnet_fullstack.png",
   },
 ];
 
@@ -76,49 +63,30 @@ export default function AchievementsSection() {
           </p>
         </div>
 
-        {/* Experience & Certificate Cards */}
-        <div className="grid grid-cols-1 md:grid-cols-3 gap-6">
-          {achievements.map((item, idx) => (
+        {/* Experience Only */}
+        <div className="grid grid-cols-1 md:grid-cols-2 gap-6">
+          {experiences.map((item, idx) => (
             <div
               key={idx}
-              className="group rounded-2xl border border-white/15 overflow-hidden bg-white/[0.05] hover:border-white/30 transition-all duration-500 hover:-translate-y-2 hover:shadow-2xl hover:shadow-white/10 flex flex-col"
+              className="rounded-2xl border border-white/15 bg-white/[0.05] hover:border-white/30 transition-all duration-500 p-6 backdrop-blur-md flex flex-col justify-between"
               style={{ backdropFilter: "blur(20px)" }}
             >
-              <div className="relative h-56 overflow-hidden bg-zinc-950 flex items-center justify-center p-2.5">
-                <img
-                  src={item.thumbnail}
-                  alt={item.title}
-                  className="w-full h-full object-contain group-hover:scale-105 transition-transform duration-700 rounded-lg"
-                />
-              </div>
-
-              <div className="p-5 flex flex-col flex-1 border-t border-white/10">
-                <span className="text-[10px] uppercase tracking-[0.22em] text-white/45 font-mono mb-2">
-                  {item.type}
+              <div>
+                <span className="text-[10px] uppercase tracking-[0.25em] text-white/45 font-mono block mb-2">
+                  Experience
                 </span>
-                <h3 className="text-base font-bold text-white leading-snug mb-1">
-                  {item.title}
+                <h3 className="text-lg font-bold text-white leading-snug mb-1">
+                  {item.role}
                 </h3>
-                <p className="text-xs text-white/75 font-medium mb-1">
+                <p className="text-sm text-white/80 font-medium mb-1">
                   {item.organization}
                 </p>
-                <p className="text-[11px] text-white/45 font-mono mb-3">
+                <p className="text-[11px] text-white/45 font-mono mb-4">
                   {item.period}
                 </p>
-                <p className="text-xs text-white/60 leading-relaxed mb-4 flex-1">
+                <p className="text-xs sm:text-sm text-white/65 leading-relaxed">
                   {item.description}
                 </p>
-                <div className="flex justify-end pt-2 border-t border-white/5">
-                  <a
-                    href={item.thumbnail}
-                    target="_blank"
-                    rel="noopener noreferrer"
-                    className="inline-flex items-center gap-1 text-[11px] text-white/70 hover:text-white transition-colors font-mono uppercase tracking-wider"
-                  >
-                    <span>View Certificate</span>
-                    <span>↗</span>
-                  </a>
-                </div>
               </div>
             </div>
           ))}
