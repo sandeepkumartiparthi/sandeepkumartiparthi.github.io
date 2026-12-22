@@ -88,6 +88,21 @@ const projects = [
 
 const certificates = [
   {
+    title: "NIT Andhra Pradesh — Summer Internship (Web App Development)",
+    tech: "NIT Andhra Pradesh • May – Jul 2026 (Offline)",
+    thumbnail: "/assets/nit_ap_internship.png",
+  },
+  {
+    title: "Huebits Tech Pvt. Ltd. — Campus Internship (Gen AI)",
+    tech: "Huebits Tech • AI Bank Assistant (Jun – Jul 2026)",
+    thumbnail: "/assets/huebits_genai_internship.png",
+  },
+  {
+    title: "Wipro TalentNext — DotNet Full Stack",
+    tech: "Wipro Digital Skills Readiness • Jul – Oct 2026",
+    thumbnail: "/assets/wipro_dotnet_fullstack.png",
+  },
+  {
     title: "Oracle — Agentic AI Certified Foundations Associate",
     tech: "Oracle University • Agentic AI Foundations",
     thumbnail: "/assets/oracle_agentic_ai.png",

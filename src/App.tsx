@@ -7,6 +7,7 @@ import favicon from "/favicon.ico";
 import WelcomeScreen from "@/components/WelcomeScreen";
 import FrontendDeveloperSection from "@/components/FrontendDeveloperSection";
 import Showcase from "./components/Showcase";
+import AchievementsSection from "@/components/AchievementsSection";
 import ContactSection from "@/components/ContactSection";
 import { Routes, Route } from "react-router-dom";
 import About from "./pages/About";
@@ -334,6 +335,7 @@ animate-[shine_4s_linear_infinite]">
           <section id="showcase">
             <Showcase />
           </section>
+          <AchievementsSection />
           <section id="contact">
             <ContactSection />
           </section>
