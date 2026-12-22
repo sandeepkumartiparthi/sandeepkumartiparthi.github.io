@@ -102,6 +102,36 @@ const certificates = [
     tech: "Wipro Digital Skills Readiness • Jul – Oct 2026",
     thumbnail: "/assets/wipro_dotnet_fullstack.png",
   },
+  {
+    title: "Oracle — Agentic AI Certified Foundations Associate",
+    tech: "Oracle University • Agentic AI Foundations",
+    thumbnail: "/assets/oracle_agentic_ai.png",
+  },
+  {
+    title: "Cisco Networking Academy — Python Essentials 1",
+    tech: "Cisco Networking Academy • 01 Apr 2025",
+    thumbnail: "/assets/cisco_python_essentials.png",
+  },
+  {
+    title: "Cisco Networking Academy — Cybersecurity Essentials",
+    tech: "Cisco Networking Academy • EdCreate Foundation",
+    thumbnail: "/assets/cisco_cybersecurity.png",
+  },
+  {
+    title: "NPTEL Online Certification — Internet of Things (IoT)",
+    tech: "IIT Kharagpur • 77% Score",
+    thumbnail: "/assets/nptel_iot.png",
+  },
+  {
+    title: "Industrial Training — Python Full Stack",
+    tech: "Myaccess Pvt Ltd • Smt B. Seetha Polytechnic College",
+    thumbnail: "/assets/python_fullstack.png",
+  },
+  {
+    title: "Cisco Networking Academy — Intro to Computer Skills",
+    tech: "Cisco Networking Academy",
+    thumbnail: "/assets/cisco_cybersecurity.png",
+  },
 ];
 
 const GithubIcon = () => (
